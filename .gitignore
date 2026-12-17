@@ -1,0 +1,6 @@
+venv/
+venv_ml/
+venv_new/
+__pycache__/
+*.pyc
+Model_Pipeline.pkl
