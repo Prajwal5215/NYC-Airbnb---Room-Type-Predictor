@@ -7,7 +7,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 app=FastAPI()
 
-model=joblib.load("Model_Pipeline.pkl")
+model=joblib.load("Model_Pipeline_small.joblib")
 
 
 COLUMNS=["latitude", "longitude", "price", "minimum_nights", "number_of_reviews", "reviews_per_month", 
