@@ -1,5 +1,4 @@
-const API_URL = "http://127.0.0.1:8000/predict";
-
+const API_URL = "https://nyc-airbnb-room-type-predictor-o7tv.onrender.com/predict";
 // Approximate neighbourhood centres: name,lat,lon
 const BOROUGHS = {
   "Manhattan": { color: "#ffc83d", spots: `Battery Park City,40.712,-74.016;Chelsea,40.746,-74.001;Chinatown,40.716,-73.997;Civic Center,40.713,-74.004;East Harlem,40.797,-73.940;East Village,40.727,-73.985;Financial District,40.707,-74.009;Flatiron District,40.741,-73.990;Gramercy,40.737,-73.984;Greenwich Village,40.732,-73.997;Harlem,40.812,-73.946;Hell's Kitchen,40.763,-73.992;Inwood,40.867,-73.921;Kips Bay,40.742,-73.977;Little Italy,40.719,-73.997;Lower East Side,40.715,-73.986;Marble Hill,40.876,-73.910;Midtown,40.755,-73.980;Morningside Heights,40.808,-73.962;Murray Hill,40.748,-73.978;NoHo,40.726,-73.993;Nolita,40.722,-73.995;Roosevelt Island,40.762,-73.950;SoHo,40.723,-74.002;Stuyvesant Town,40.732,-73.977;Theater District,40.759,-73.985;Tribeca,40.718,-74.008;Two Bridges,40.711,-73.993;Upper East Side,40.773,-73.956;Upper West Side,40.787,-73.975;Washington Heights,40.845,-73.940;West Village,40.735,-74.005` },
